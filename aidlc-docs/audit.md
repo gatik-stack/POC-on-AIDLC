@@ -31,3 +31,11 @@
 **Context**: INCEPTION - Reverse Engineering Approval Gate
 
 ---
+
+## User Clarification
+**Timestamp**: 2026-06-04T08:06:27Z
+**User Input**: "I only needed Unit tests for the app.py routes are the current file routes wrong what is all this stuff?"
+**AI Response**: "Clarified that the existing routes are not obviously wrong and narrowed the work to route unit tests only."
+**Context**: Scope clarification after Reverse Engineering Approval Gate
+
+---
